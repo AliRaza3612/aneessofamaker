@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#092f28">
+  <meta name="description" content="SOFA SELECTION® — professional sofa repair and upholstery in Pandan Indah, Kuala Lumpur. Contact us on WhatsApp for enquiries and quotations.">
+  <title>SOFA SELECTION® | Sofa Repair & Upholstery Kuala Lumpur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--green:#092f28;--green2:#12483c;--gold:#d8bb7b;--cream:#f6f3ec;--ink:#18251f;--muted:#69756e;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:'DM Sans',sans-serif;color:var(--ink);background:var(--cream)}
+    a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+    .topline{background:#061f1b;color:#e9dfc9;font-size:12px;letter-spacing:.08em;padding:9px 0;text-align:center}
+    header{position:absolute;z-index:10;top:34px;left:0;width:100%;color:white;border-bottom:1px solid #ffffff25}
+    .nav{height:84px;display:flex;align-items:center;justify-content:space-between}.brand{font-family:'Playfair Display',serif;font-size:25px;letter-spacing:.07em;color:#f1d99f}.brand small{display:block;font:9px 'DM Sans',sans-serif;letter-spacing:.28em;color:#fff;margin-top:3px}
+    nav{display:flex;gap:30px;align-items:center;font-size:12px;letter-spacing:.12em;text-transform:uppercase}nav a{opacity:.9}nav a:hover{color:var(--gold)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 21px;background:var(--gold);color:#172c24;border:1px solid var(--gold);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;transition:.25s}
+    .nav-cta:hover,.btn:hover{background:#f0dcae;transform:translateY(-2px)}
+    .menu{display:none;background:none;border:1px solid #ffffff66;color:white;padding:9px 12px}
+    .hero{min-height:760px;height:92vh;max-height:900px;position:relative;display:flex;align-items:center;color:white;background:linear-gradient(90deg,rgba(4,27,23,.88),rgba(4,27,23,.48) 54%,rgba(4,27,23,.12)),url('https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=2200&q=88') center/cover}
+    .hero:after{content:"";position:absolute;inset:auto 0 0;height:150px;background:linear-gradient(transparent,var(--cream))}
+    .hero-content{position:relative;z-index:1;padding-top:100px;max-width:690px}.eyebrow{color:var(--gold);font-size:11px;letter-spacing:.25em;text-transform:uppercase;font-weight:700}
+    h1,h2,h3,p{margin-top:0}h1,h2{font-family:'Playfair Display',serif;font-weight:500}h1{font-size:clamp(48px,7vw,88px);line-height:1.02;margin:22px 0}.hero p{font-size:17px;line-height:1.8;color:#e4e8e3;max-width:500px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}
+    .btn-outline{background:transparent;color:white;border-color:#ffffff88}.btn-outline:hover{background:#ffffff18}.hero-note{margin-top:48px;color:#d8d8ce;font-size:11px;letter-spacing:.13em;text-transform:uppercase}
+    section{padding:105px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 48px}.section-head h2{font-size:clamp(36px,5vw,54px);margin:13px 0}.section-head p{color:var(--muted);line-height:1.8}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.service{background:white;box-shadow:0 12px 40px #172b1c0a}.service img{width:100%;height:230px;object-fit:cover;display:block}.service-body{padding:25px}.service h3{font-family:'Playfair Display',serif;font-size:24px;font-weight:500;margin-bottom:10px}.service p{color:var(--muted);font-size:14px;line-height:1.75;min-height:74px}.text-link{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#997a3f}
+    .split{background:var(--green);color:white}.split-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.split img{width:100%;height:540px;object-fit:cover}.split h2{font-size:clamp(38px,5vw,58px);line-height:1.1;margin:16px 0}.split p{color:#d0dcd5;line-height:1.9}.points{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:30px 0}.point{border-top:1px solid #ffffff3a;padding-top:14px;color:#e7e9e2;font-size:13px}.point b{display:block;color:var(--gold);font-size:12px;letter-spacing:.1em;margin-bottom:7px}
+    .process{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.step{padding:27px 22px;border:1px solid #ded9cd;background:#fbfaf6}.step .num{font-family:'Playfair Display',serif;font-size:38px;color:#b39356}.step h3{font-family:'Playfair Display',serif;font-size:21px;font-weight:500;margin:13px 0 9px}.step p{font-size:13px;line-height:1.75;color:var(--muted);margin:0}
+    .gallery{background:#eeeae0}.gallery-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;grid-template-rows:230px 230px;gap:14px}.gallery-grid img{width:100%;height:100%;object-fit:cover}.gallery-grid img:first-child{grid-row:span 2}
+    .contact{background:#092f28;color:white}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px}.contact h2{font-size:clamp(40px,5vw,58px);line-height:1.1}.contact p{color:#d1ded7;line-height:1.8}.detail{display:flex;gap:15px;margin:25px 0;align-items:flex-start}.detail-icon{color:var(--gold);font-size:20px}.detail b{display:block;color:var(--gold);font-size:11px;letter-spacing:.15em;text-transform:uppercase;margin-bottom:7px}.detail span{line-height:1.7;color:#f1f2ec}
+    form{background:#fff;color:var(--ink);padding:34px}.form-title{font-family:'Playfair Display',serif;font-size:28px;margin-bottom:20px}.field{margin:15px 0}.field label{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;margin-bottom:8px}.field input,.field select,.field textarea{width:100%;padding:14px;border:1px solid #deded6;background:#faf9f5;font:14px 'DM Sans',sans-serif;outline:none}.field input:focus,.field textarea:focus,.field select:focus{border-color:#b39356}.field textarea{min-height:100px;resize:vertical}form .btn{width:100%;cursor:pointer}
+    footer{background:#061f1b;color:#d9e0d8;padding:28px 0;font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}.foot-brand{font-family:'Playfair Display',serif;color:var(--gold);font-size:18px;letter-spacing:.08em}
+    .wa-float{position:fixed;right:22px;bottom:22px;z-index:20;background:#20c76a;color:#062a1d;border-radius:50px;padding:15px 19px;font-size:12px;font-weight:700;box-shadow:0 8px 30px #0003;display:flex;align-items:center;gap:9px}
+    .wa-float:hover{transform:translateY(-3px)}.wa-dot{width:9px;height:9px;background:#fff;border-radius:50%}
+    @media(max-width:850px){nav{display:none;position:absolute;top:84px;left:0;right:0;background:#092f28;padding:22px;flex-direction:column;align-items:flex-start;gap:20px}.menu{display:block}.nav.open nav{display:flex}.nav-cta{display:none}.hero{min-height:700px;height:90vh;background-position:58% center}.services{grid-template-columns:1fr 1fr}.split-grid,.contact-grid{grid-template-columns:1fr;gap:38px}.split img{height:380px}.process{grid-template-columns:1fr 1fr}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:220px 180px 180px}.gallery-grid img:first-child{grid-row:span 2}.gallery-grid img:last-child{display:none}}
+    @media(max-width:560px){.wrap{width:min(100% - 32px,1160px)}.topline{font-size:10px}.nav{height:72px}.brand{font-size:21px}.hero{min-height:690px}.hero-content{padding-top:80px}.hero p{font-size:15px}.hero-actions{flex-direction:column;align-items:stretch;max-width:290px}.hero-actions .btn{width:100%}section{padding:75px 0}.services{grid-template-columns:1fr}.service img{height:220px}.split-grid{gap:30px}.split img{height:300px}.points{grid-template-columns:1fr 1fr}.process{grid-template-columns:1fr 1fr;gap:10px}.step{padding:20px 15px}.gallery-grid{grid-template-rows:170px 140px 140px;gap:8px}.contact-grid{gap:28px}form{padding:23px}.foot{flex-direction:column;align-items:flex-start}.wa-float{right:14px;bottom:14px;padding:13px 16px}}
+  </style>
+</head>
+<body>
+  <div class="topline">SOFA REPAIR & UPHOLSTERY SPECIALISTS · KUALA LUMPUR, MALAYSIA</div>
+  <header>
+    <div class="wrap nav" id="nav">
+      <a class="brand" href="#home">SOFA SELECTION®<small>SOFA REPAIR & UPHOLSTERY</small></a>
+      <nav>
+        <a href="#home">Home</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#about">About</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="https://wa.me/601128158075" target="_blank" rel="noopener">WhatsApp Us ↗</a>
+      <button class="menu" aria-label="Open menu" onclick="document.getElementById('nav').classList.toggle('open')">MENU</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-content">
+        <div class="eyebrow">A fresh look. A new life.</div>
+        <h1>BRING YOUR<br>SOFA BACK<br><em style="color:var(--gold)">TO LIFE.</em></h1>
+        <p>Give your favourite sofa a beautiful new look. Professional sofa repair and upholstery enquiries in Kuala Lumpur.</p>
+        <div class="hero-actions">
+          <a class="btn" href="https://wa.me/601128158075?text=Hello%20Sofa%20Selection%2C%20I%20would%20like%20to%20request%20a%20quotation.">Get a quotation <span>↗</span></a>
+          <a class="btn btn-outline" href="#services">Explore services</a>
+        </div>
+        <div class="hero-note">Thoughtful workmanship · Upholstery · Sofa restoration</div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">What we do</div><h2>Care for every detail.</h2><p>From worn upholstery to sofa refresh projects, explore the services available from SOFA SELECTION®.</p></div>
+        <div class="services">
+          <article class="service"><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=85" alt="Contemporary sofa in a living room"><div class="service-body"><h3>Sofa Repair</h3><p>Enquire about repairing worn, damaged or tired-looking sofas and bringing them back into use.</p><a class="text-link" href="https://wa.me/601128158075?text=Hello%2C%20I%20am%20interested%20in%20sofa%20repair.">Enquire now ↗</a></div></article>
+          <article class="service"><img src="https://images.unsplash.com/photo-1550254478-7069e6e761eb?auto=format&fit=crop&w=900&q=85" alt="Elegant upholstered furniture"><div class="service-body"><h3>Reupholstery</h3><p>Refresh the appearance of your sofa with an upholstery service suited to your requirements.</p><a class="text-link" href="https://wa.me/601128158075?text=Hello%2C%20I%20am%20interested%20in%20sofa%20reupholstery.">Enquire now ↗</a></div></article>
+          <article class="service"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85" alt="Luxury home interior"><div class="service-body"><h3>Fabric & Cushion Refresh</h3><p>Discuss fabric replacement and cushion refresh options for your sofa with the team.</p><a class="text-link" href="https://wa.me/601128158075?text=Hello%2C%20I%20would%20like%20to%20ask%20about%20fabric%20or%20cushion%20refresh.">Enquire now ↗</a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="split" id="about">
+      <div class="wrap split-grid">
+        <img src="https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?auto=format&fit=crop&w=1200&q=85" alt="Elegant living room furniture">
+        <div><div class="eyebrow">SOFA SELECTION®</div><h2>Give your sofa a second story.</h2><p>Your sofa is part of your everyday living. SOFA SELECTION® focuses on sofa repair and upholstery enquiries, helping customers explore ways to refresh furniture they love.</p><div class="points"><div class="point"><b>01 / REPAIR</b>Sofa repair enquiries</div><div class="point"><b>02 / REFRESH</b>Upholstery options</div><div class="point"><b>03 / DISCUSS</b>Personalised enquiries</div><div class="point"><b>04 / CONNECT</b>Direct WhatsApp contact</div></div><a class="btn" href="https://wa.me/601128158075">Talk to our team ↗</a></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Simple steps</div><h2>How to get started.</h2><p>Send your enquiry directly to SOFA SELECTION® and discuss your sofa requirements.</p></div>
+        <div class="process">
+          <div class="step"><div class="num">01</div><h3>Contact us</h3><p>Start a conversation through WhatsApp.</p></div>
+          <div class="step"><div class="num">02</div><h3>Share details</h3><p>Tell us what needs repairing or refreshing.</p></div>
+          <div class="step"><div class="num">03</div><h3>Discuss options</h3><p>Share photos and discuss your requirements and quotation.</p></div>
+          <div class="step"><div class="num">04</div><h3>Next steps</h3><p>Confirm the service details directly with the team.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Furniture inspiration</div><h2>A closer look at comfort.</h2><p>Explore upholstery and living-room inspiration. Images are illustrative and not represented as completed customer projects.</p></div>
+        <div class="gallery-grid">
+          <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1100&q=85" alt="Modern sofa inspiration">
+          <img src="https://images.unsplash.com/photo-1550254478-7069e6e761eb?auto=format&fit=crop&w=800&q=85" alt="Upholstered furniture inspiration">
+          <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=85" alt="Modern living room">
+          <img src="https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?auto=format&fit=crop&w=800&q=85" alt="Elegant home interior">
+          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=85" alt="Comfortable living room">
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap contact-grid">
+        <div><div class="eyebrow">Let's talk about your sofa</div><h2>Ready for a fresh start?</h2><p>Contact SOFA SELECTION® to discuss sofa repair and upholstery services. Send us a photo of your sofa on WhatsApp to begin your enquiry.</p>
+          <div class="detail"><div class="detail-icon">◉</div><div><b>WhatsApp</b><span>+60 11-2815 8075</span></div></div>
+          <div class="detail"><div class="detail-icon">⌖</div><div><b>Visit / Location</b><span>13 Jalan Pandan Indah 3/3b,<br>Pandan Indah, Kuala Lumpur, Malaysia</span></div></div>
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&query=13%20Jalan%20Pandan%20Indah%203%2F3b%2C%20Pandan%20Indah%2C%20Kuala%20Lumpur%2C%20Malaysia" target="_blank" rel="noopener">Get directions ↗</a>
+        </div>
+        <form id="enquiryForm">
+          <div class="form-title">Send an enquiry</div>
+          <div class="field"><label for="customer">Your name</label><input id="customer" name="customer" placeholder="Enter your name" required></div>
+          <div class="field"><label for="phone">Your WhatsApp number</label><input id="phone" name="phone" placeholder="+60 ..." required></div>
+          <div class="field"><label for="service">Service interested in</label><select id="service" name="service"><option>Sofa Repair</option><option>Sofa Reupholstery</option><option>Fabric Replacement</option><option>Cushion Refresh</option><option>Other enquiry</option></select></div>
+          <div class="field"><label for="message">How can we help?</label><textarea id="message" name="message" placeholder="Tell us a little about your sofa..."></textarea></div>
+          <div class="field"><label for="photos">Upload your old sofa photos (optional)</label><input id="photos" name="photos" type="file" accept="image/*" multiple><div id="photoPreview" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"></div><p id="photoNote" style="font-size:11px;color:#788078;margin:8px 0 0;line-height:1.6">Choose up to 4 photos to preview them here. WhatsApp cannot attach photos automatically, so after it opens, tap the attach button and send the same photos in the chat.</p></div>
+          <button class="btn" type="submit">Send via WhatsApp ↗</button>
+          <p style="font-size:11px;color:#788078;margin:13px 0 0;line-height:1.6">Your enquiry will open in WhatsApp so you can review and send it directly.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap foot"><div><div class="foot-brand">SOFA SELECTION®</div><div style="margin-top:5px">Sofa Repair & Upholstery · Kuala Lumpur, Malaysia</div></div><div>© <span id="year"></span> SOFA SELECTION®. All Rights Reserved.</div></div></footer>
+  <a class="wa-float" href="https://wa.me/601128158075?text=Hello%20Sofa%20Selection%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener"><span class="wa-dot"></span> WhatsApp Us</a>
+  <script>
+    document.getElementById('year').textContent=new Date().getFullYear();
+    document.getElementById('enquiryForm').addEventListener('submit',function(e){
+      e.preventDefault();
+      const name=document.getElementById('customer').value.trim();
+      const phone=document.getElementById('phone').value.trim();
+      const service=document.getElementById('service').value;
+      const message=document.getElementById('message').value.trim();
+      const photoCount=document.getElementById('photos').files.length;
+      const text=`Hello SOFA SELECTION®, I would like to make an enquiry.%0A%0AName: ${encodeURIComponent(name)}%0AMy WhatsApp: ${encodeURIComponent(phone)}%0AService: ${encodeURIComponent(service)}%0AMessage: ${encodeURIComponent(message)}${photoCount?'%0APhotos: '+encodeURIComponent(photoCount+' old sofa photo(s), I will send them in this chat'):''}%0A%0APlease let me know the next steps.`;
+      window.open('https://wa.me/601128158075?text='+text,'_blank','noopener');
+    });
+    document.getElementById('photos').addEventListener('change',function(){
+      const box=document.getElementById('photoPreview');box.innerHTML='';
+      const files=Array.from(this.files);
+      files.slice(0,4).forEach(function(f){
+        if(!f.type.startsWith('image/'))return;
+        const r=new FileReader();
+        r.onload=function(){const i=new Image();i.src=r.result;i.alt='Your sofa photo';i.style.cssText='width:80px;height:80px;object-fit:cover;border:1px solid #deded6';box.appendChild(i)};
+        r.readAsDataURL(f);
+      });
+      if(files.length>4)document.getElementById('photoNote').textContent='Showing the first 4 photos. Please send all of your photos in the WhatsApp chat.';
+    });
+  </script>
+</body>
+</html>
